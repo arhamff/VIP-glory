@@ -1,0 +1,25 @@
+# Secrets and runtime state
+.gate_secret
+accounts.json
+users.json
+devices.json
+user_devices.json
+token_cache.json
+clan_history.json
+bot_pool.json
+reviews.json
+teams/
+review_uploads/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Logs and local data
+*.log
